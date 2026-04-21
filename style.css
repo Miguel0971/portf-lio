@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "minecraft";
+    src: url("./assets/Minecraft.ttf");
+}
+
+@font-face {
+    font-family: "titulos";
+    src: url("./assets/04B_30__.TTF");
+}
+
+.divPai {
+    background-image: url("./assets/wallpaper.webp");
+    background-size: cover;
+    color: rgba(255, 255, 255, 0.90);
+}
+
+h1,
+h2 {
+    font-family: "titulos";
+    font-weight: 400;
+}
+
+h3,
+p {
+    font-family: "minecraft";
+    font-weight: 400;
+}
+
+.divEstrela{
+    width: 100%;
+    height: 200vh;
+    position: absolute;
+    .estrela {
+        position: sticky;
+        top: 0;
+    }
+}
+
+section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sec1 {
+    gap: 2vw;
+
+    .mensagem {
+        background-color: rgb(1, 52, 114);
+        padding: 1vw 1.2vw;
+        border: .5vw solid rgb(2, 25, 54);
+        box-shadow: 3px 3px 10px rgb(55, 100, 155) inset;
+    }
+
+    h1 {
+        font-size: 10vw;
+        width: min-content;
+        -webkit-text-stroke: .3vw;
+        -webkit-text-stroke-color: rgb(118, 145, 177);
+    }
+
+    p {
+        font-size: 1.6vw;
+    }
+}
+
+.sec2 {
+    align-items: end;
+    padding: 2vw;
+    h2 {
+        font-size: 4vw;
+        -webkit-text-stroke: .2vw;
+        -webkit-text-stroke-color: rgb(7, 55, 114);
+        font-weight: 400;
+    }
+
+    h3 {
+        font-size: 2vw;
+        text-align: right;
+        -webkit-text-stroke: .1vw;
+        -webkit-text-stroke-color: rgb(1, 69, 153);
+        font-weight: 400;
+    }
+
+    h3:first-child {
+        margin-top: 1vw;
+    }
+
+}
+
+.sec4, .zoom {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+}
+
+.zoom {
+    overflow-x: hidden;
+}
+
+
+.zoom .section {
+    width: 100%;
+    height: 100vh;
+}
+
+.zoom .section.hero {
+    background-image: url("./assets/azul\ 4k.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.image-container{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    perspective: 500px;
+    overflow: hidden;
+}
+
+.image-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.mask {
+    position: absolute;
+    inset: 0;
+    background: black;
+
+    mask-image: radial-gradient(circle at center, transparent 120px, black 140px);
+    -webkit-mask-image: radial-gradient(circle at center, transparent 120px, black 140px);
+
+    pointer-events: none;
+}
+.sec3 {
+    align-items:start;
+    .sobremim {
+        padding:2vw;
+        max-width: 500px;
+        h2 {
+            font-size: 4vw;
+            -webkit-text-stroke: .2vw;
+            -webkit-text-stroke-color: rgb(7, 55, 114);
+            width: min-content;
+            font-weight: 400;
+        }
+
+        h3 {
+            font-size: 2vw;
+            text-align: left;
+            -webkit-text-stroke: .1vw;
+            -webkit-text-stroke-color: rgb(1, 69, 153);
+            font-weight: 400;
+        }
+    }
+
+}
+
+/* RESPONSIVIDADE */
+@media screen and (max-width: 767px) {}
